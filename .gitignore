@@ -26,4 +26,4 @@ packages/
 *.log
 *.tmp
 *.temp
-2025/1/input.csv
+*/**/input.csv
