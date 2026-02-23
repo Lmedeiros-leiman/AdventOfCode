@@ -1,6 +1,8 @@
 <Solution>
   <Folder Name="/2025/">
-    <Project Path="2025/1/1.csproj"/>
-    <Project Path="2025/1.2/1.2.csproj"/>
+    <Project Path="2025/1.2/1.2.csproj" />
+    <Project Path="2025/1/1.csproj" />
+    <Project Path="2025/2.2/2.2.csproj" Id="fcadd46d-a68c-40dd-8639-aae0a0e3c6b6" />
+    <Project Path="2025/2/2.csproj" Id="4536fab7-074a-4136-a09e-53e972f7687b" />
   </Folder>
 </Solution>
